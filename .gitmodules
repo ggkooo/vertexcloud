@@ -1,0 +1,20 @@
+[submodule "b-vertex-cloud"]
+	path = b-vertex-cloud
+	url = git@github.com:ggkooo/b-vertex-cloud.git
+	branch = master
+[submodule "f-vertex-cloud"]
+	path = f-vertex-cloud
+	url = git@github.com:ggkooo/f-vertex-cloud.git
+	branch = master
+[submodule "b-vertexcloud-landing"]
+	path = b-vertexcloud-landing
+	url = git@github.com:ggkooo/b-vertexcloud-landing.git
+	branch = main
+[submodule "f-vertexcloud-landing"]
+	path = f-vertexcloud-landing
+	url = git@github.com:ggkooo/f-vertexcloud-landing.git
+	branch = main
+[submodule "t-vertexcloud"]
+	path = t-vertexcloud
+	url = git@github.com:ggkooo/t-vertexcloud.git
+	branch = master
